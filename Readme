@@ -1,0 +1,2 @@
+POST :  /api/v1/treemaps            Upload Excel file and generate TreeMap JSON
+GET  :  /api/v1/treemaps/{fileId}   Fetch processed JSON data by File ID
